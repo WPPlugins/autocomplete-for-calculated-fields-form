@@ -3,7 +3,7 @@
 Plugin Name: Autocomplete for Calculated Fields Form
 Plugin URI: https://cff-bundles.dwbooster.com/product/autocomplete
 Description: Suggests words and phrases to auto-complete text field values as the user types.
-Version: 1.0.0
+Version: 1.0.1
 Text Domain: cff-autocomplete
 Author: CodePeople
 Author URI: https://cff-bundles.dwbooster.com
@@ -13,7 +13,7 @@ License: GPL
 if ( ! class_exists( 'AUTOCOMPLETE_CALCULATED_FIELDS_FORM' ) ) {
 	class AUTOCOMPLETE_CALCULATED_FIELDS_FORM {
 
-		private static $version = '1.0.0';
+		private static $version = '1.0.1';
 		private static $obj;
 		public static function init() {
 			self::$obj = new AUTOCOMPLETE_CALCULATED_FIELDS_FORM();
@@ -82,7 +82,7 @@ if ( ! class_exists( 'AUTOCOMPLETE_CALCULATED_FIELDS_FORM' ) ) {
 
 		public function dashboard_message() {
 			// Display dashboard message including a link to the Calculated Fields Form plugin
-			if ( current_user_can( 'manage_options' ) ) {
+			if ( current_user_can( 'manage_options' ) && ! defined( 'CP_CALCULATEDFIELDSF_VERSION' ) ) {
 				$screen = get_current_screen();
 				// Check if it is the plugins or dashboard page
 				if ( 'dashboard' == $screen->id || 'plugins' == $screen->id ) {

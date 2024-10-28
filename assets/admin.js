@@ -23,7 +23,7 @@
 
         fbuilderjQuery.fbuilder.controls[c].prototype['editItemEvents'] = (function (ctrl) {
             return function () {
-                fbuilderjQuery('#sSmartAutocomplete').bind('change', {
+                fbuilderjQuery('#sSmartAutocomplete').on('change', {
                     obj: this
                 }, function (e) {
                     e.data.obj.SmartAutocomplete = fbuilderjQuery(this).is(':checked');

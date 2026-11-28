@@ -4,8 +4,8 @@ Tags:music cff,autocomplete,text field,terms suggestion,words
 Donate link: https://cff-bundles.dwbooster.com/product/autocomplete
 Requires at least: 4.4
 Requires PHP: 5.4
-Tested up to: 6.7
-Stable tag: 1.0.3
+Tested up to: 7.2
+Stable tag: 1.1.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -38,6 +38,10 @@ The "Autocomplete for Calculated Fields Form" plugin includes the "Smart Autocom
 02. Suggested phrases in the public web form.
 
 == Changelog ==
+
+= 1.1.0 =
+
+* Fixes a conflict between plugin version.
 
 = 1.0.3 =
 

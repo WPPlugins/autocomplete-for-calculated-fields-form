@@ -6,6 +6,7 @@
 
         c = control_types[i];
 
+		if (!( c in fbuilderjQuery.fbuilder.controls )) continue;
         if (!('SmartAutocomplete' in fbuilderjQuery.fbuilder.controls[c].prototype)) {
             fbuilderjQuery.fbuilder.controls[c].prototype['SmartAutocomplete'] = false;
         }
